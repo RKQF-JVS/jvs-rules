@@ -85,7 +85,8 @@ jvs-rules是基于JVS快速开发平台上构建的一个原生应用，整体�
 
 ### 技术交流与商务支持
 
-<img width="214" height="376" alt="微信图片_20261117172047_92_98" src="https://github.com/user-attachments/assets/747c6c6b-4475-46ea-876d-3488756f73d8" />
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/2325cff6-1844-4278-a9be-167db0d99356" />
+
 
 
 
@@ -115,6 +116,6 @@ jvs-rules是基于JVS快速开发平台上构建的一个原生应用，整体�
 
 如因人数限制无法加群时，可加运营同学拉入技术交流群
 
-![谭京](https://github.com/user-attachments/assets/dc75b980-bb38-4e13-bc79-aaaf55d32594)
+<img width="156" height="222" alt="微信图片_20261210092711_125_98" src="https://github.com/user-attachments/assets/314ac566-5a9a-4966-affd-b0583ca71e4a" />
 
 
