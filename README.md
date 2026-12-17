@@ -1,15 +1,34 @@
-## jvs-rules（规则引擎）
+<h1 align="center">JVS-Rules · JVS 规则引擎</h1>
 
-### 介绍
-本项目是基于JVS逻辑引擎构建的规则引擎，将JVS低代码开发平台的逻辑引擎简化，交互优化，从而形成侧重于金融风控、场景规则计算、在线决策的JVS-Rules。逻辑引擎 侧重于逻辑处理（数据加工、规则判断、业务拼装） ，规则引擎侧重于规则判断，主要用于风控决策、规则过滤、行为评分等场景，采用极简的使用门槛、不过度依赖于编程技术要求的前提下，构建支持在线的变量加工、界面拖拽、在线测试等多种功能。
+<p align="center">在浏览器中配置、组合和测试业务规则</p>
 
-![输入图片说明](img/image%E8%A7%84%E5%88%99.png)
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Cloud-468439?style=flat-square" alt="Spring Cloud">
+  <img src="https://img.shields.io/badge/Vue.js-25865E?style=flat-square" alt="Vue.js">
+  <img src="https://img.shields.io/badge/Element_UI-2879C9?style=flat-square" alt="Element UI">
+</p>
 
-### 软件技术栈
-采用 JVS（spring cloud的快速应用脚手架）构架，前端VUE+ElementUI。
-jvs-rules是基于JVS快速开发平台上构建的一个原生应用，整体架构体系如下。
+<p align="center">
+  <a href="https://rules.bctools.cn/">在线体验</a> · <a href="https://bctools.cn/product/rule">产品介绍</a> · <a href="#规则工具">规则工具</a> · <a href="https://github.com/RKQF-JVS/jvs-rules/issues">问题反馈</a>
+</p>
 
+**JVS-Rules** 是一款自主研发的纯 Java 规则引擎，也是面向业务的智能风控决策引擎，可运行在 Windows、Linux、Unix 等操作系统上。内置决策集、决策表、交叉决策表（决策矩阵）、决策树、评分卡、决策流等多种规则设计工具，采用纯浏览器编辑模式，业务人员也能快速上手配置业务规则。
 
+例如，运营团队要把金卡会员的发券门槛从 200 元降到 150 元。只要把门槛配置在决策表里，就可以调整对应的金额区间，再用 149.99 元和 150 元两笔订单检查新规则的边界。
+
+![决策流程配置](https://raw.githubusercontent.com/RKQF-JVS/jvs-rules/main/img/imagejueceliu.png)
+
+## 规则工具
+
+| 要解决的问题 | 选用工具 | 示例 |
+| --- | --- | --- |
+| 一次检查多项独立条件 | 决策集 | 检查账户状态、申请资格和资料完整性 |
+| 根据多列条件匹配结果 | 决策表 | 根据会员等级和订单金额确定优惠券面额 |
+| 从两个维度交叉查值 | 交叉决策表（决策矩阵） | 按产品类型和存款期限查找年利率 |
+| 根据上一步结果继续判断 | 决策树 | 先判断是否为新客户，再按不同条件审核 |
+| 将多项指标汇总为分数 | 评分卡 | 按履约记录和账户活跃度计算行为分 |
+| 安排多个判断步骤的执行顺序 | 决策流 | 先检查准入条件，通过后再评分和分级 |
 
 ### 项目特点
 
@@ -53,7 +72,7 @@ jvs-rules是基于JVS快速开发平台上构建的一个原生应用，整体�
 
 
 
-### 部分界面截图
+## 界面预览
 
 自动化决策管理：
 ![输入图片说明](img/imagejuece.png)
@@ -61,12 +80,17 @@ jvs-rules是基于JVS快速开发平台上构建的一个原生应用，整体�
 决策流程配置：
 ![输入图片说明](img/imagejueceliu.png)
 
-变量公式加工设计
+使用类 Excel 公式加工变量
 ![输入图片说明](img/image%E5%85%AC%E5%BC%8F.png)
 
 多种业务场景
 ![输入图片说明](img/image%E5%A4%9A%E5%9C%BA%E6%99%AF.png)
 
+## 技术栈
+
+- **规则引擎**采用 Java 开发，可运行于 Windows、Linux 和 Unix。
+- **服务端**基于 JVS 快速开发平台，采用 Spring Cloud 微服务架构。
+- **前端**采用 Vue.js 和 Element UI，支持在浏览器中拖拽编排规则、使用类 Excel 公式加工变量和在线测试。
 
 ### 能力扩展
 
