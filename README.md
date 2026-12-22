@@ -109,7 +109,7 @@
 
 ### 技术交流与商务支持
 
-<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/2325cff6-1844-4278-a9be-167db0d99356" />
+<img width="203" height="341" alt="微信图片_20261222085931_141_98" src="https://github.com/user-attachments/assets/96e3270d-bd3e-4ce0-be15-d2a056fd3c02" />
 
 
 
